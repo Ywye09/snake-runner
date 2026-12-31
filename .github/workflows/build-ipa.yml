@@ -1,0 +1,71 @@
+name: Build IPA for TrollStore
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'SnakeRunner/**'
+      - 'SnakeRunner.xcodeproj/**'
+      - '.github/workflows/build-ipa.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Select Xcode 15.4
+        run: sudo xcode-select -s /Applications/Xcode_15.4.app/Contents/Developer || sudo xcode-select -p
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Build unsigned app
+        run: |
+          xcodebuild -project SnakeRunner.xcodeproj \
+            -target SnakeRunner \
+            -sdk iphoneos \
+            -configuration Release \
+            -derivedDataPath DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGN_STYLE=Manual \
+            DEVELOPMENT_TEAM="" \
+            PRODUCT_BUNDLE_IDENTIFIER=com.ywye09.snakerunner
+
+      - name: Package IPA
+        run: |
+          APP_PATH=$(find DerivedData/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "App found: $APP_PATH"
+          ls -lh "$APP_PATH"
+          mkdir -p Payload
+          cp -r "$APP_PATH" Payload/
+          zip -r SnakeRunner.ipa Payload
+          ls -lh SnakeRunner.ipa
+          rm -rf Payload
+
+      - name: Upload IPA as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: SnakeRunner-ipa
+          path: SnakeRunner.ipa
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Create Release with IPA
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1-trollstore
+          name: Snake Runner v0.1 for TrollStore
+          body: |
+            未签名的 IPA，适用于 TrollStore 直接安装。
+            iOS 16.2+，在 TrollStore 里打开这个 IPA 文件即可安装。
+            这是自动构建的版本，未经过 Xcode 本地编译验证以外的真机测试。
+          files: SnakeRunner.ipa
+          draft: false
+          prerelease: false
