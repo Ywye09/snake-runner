@@ -65,23 +65,6 @@ struct ContentView: View {
                 gameOverOverlay
             }
         }
-        // 方向键：在 iPad / Mac 上接键盘时也能玩。
-        .onKeyPress(.leftArrow) {
-            scene?.moveLeft()
-            return .handled
-        }
-        .onKeyPress(.rightArrow) {
-            scene?.moveRight()
-            return .handled
-        }
-        .onKeyPress(.upArrow) {
-            scene?.jump()
-            return .handled
-        }
-        .onKeyPress(.downArrow) {
-            scene?.slide()
-            return .handled
-        }
         .onAppear {
             setupSceneIfNeeded()
         }
@@ -99,7 +82,7 @@ struct ContentView: View {
                 .foregroundStyle(.white.opacity(0.9))
                 .multilineTextAlignment(.center)
             VStack(alignment: .leading, spacing: 6) {
-                Text("👈 👉 滑动或方向键：换道")
+                Text("👈 👉 左右滑动或点 ◀ ▶：换道")
                 Text("☝️ 上滑：跳过低障碍（橙色）")
                 Text("👇 下滑：滑过高障碍（紫色）")
                 Text("🧱 红色整格障碍：只能换道躲开")
@@ -214,6 +197,8 @@ struct ContentView: View {
     }
 }
 
-#Preview {
-    ContentView()
+struct ContentView_Previews: PreviewProvider {
+    static var previews: some View {
+        ContentView()
+    }
 }
