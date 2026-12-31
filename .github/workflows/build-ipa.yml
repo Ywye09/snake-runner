@@ -14,16 +14,13 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Select Xcode 15.4
-        run: sudo xcode-select -s /Applications/Xcode_15.4.app/Contents/Developer || sudo xcode-select -p
-
       - name: Show Xcode version
-        run: xcodebuild -version
+        run: xcodebuild -version; ls /Applications | grep -i xcode || true
 
       - name: Build unsigned app
         run: |
