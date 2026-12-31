@@ -1,0 +1,312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		31DE4E5F9946ED3BE70909E2 /* SnakeRunnerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 374270848E71B5C746993DD9 /* SnakeRunnerApp.swift */; };
+		3DCEA7B5749DDC7C680FC1CD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F979DF3F27A5A8185378EE8 /* ContentView.swift */; };
+		74D337556A83FD7D562A2658 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09DB486CFF165DE793B825B8 /* GameScene.swift */; };
+		68E0E9F97310CD0A55F1FB6A /* Snake.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CECB656F66815413545E005 /* Snake.swift */; };
+		33453041995244CA14727870 /* GameConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A3A495E51F12192A5F03FF5 /* GameConfig.swift */; };
+		C9CD461C0DAE97E512A4E237 /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81059AD03F2B8FE98C06D799 /* GameState.swift */; };
+		58D7E49CFBFFA2D11013730E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DF46A0FFE4B506FF9C58F8BA /* Assets.xcassets */; };
+		71166240115A0A73D5CCE708 /* SpriteKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9C5E4B5FFC63D05046CCE944 /* SpriteKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		374270848E71B5C746993DD9 /* SnakeRunnerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnakeRunnerApp.swift; sourceTree = "<group>"; };
+		7F979DF3F27A5A8185378EE8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		09DB486CFF165DE793B825B8 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		3CECB656F66815413545E005 /* Snake.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snake.swift; sourceTree = "<group>"; };
+		1A3A495E51F12192A5F03FF5 /* GameConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameConfig.swift; sourceTree = "<group>"; };
+		81059AD03F2B8FE98C06D799 /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		DF46A0FFE4B506FF9C58F8BA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5A0AF0382516B4863776AD39 /* SnakeRunner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnakeRunner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C5E4B5FFC63D05046CCE944 /* SpriteKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SpriteKit.framework; path = System/Library/Frameworks/SpriteKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9FF55970AA822286C6B966AD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71166240115A0A73D5CCE708 /* SpriteKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AE7B544DF136DB73FBE8858A = {
+			isa = PBXGroup;
+			children = (
+				780F1B6B1B0FECBC3DF58B7E /* SnakeRunner */,
+				AA6BE604551B910F6220B523 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA6BE604551B910F6220B523 = {
+			isa = PBXGroup;
+			children = (
+				5A0AF0382516B4863776AD39 /* SnakeRunner.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		780F1B6B1B0FECBC3DF58B7E = {
+			isa = PBXGroup;
+			children = (
+				374270848E71B5C746993DD9 /* SnakeRunnerApp.swift */,
+				7F979DF3F27A5A8185378EE8 /* ContentView.swift */,
+				75C59C2A2912BEFC04A9CE4D /* Game */,
+				A03AA637DD96FAA7449AF7A1 /* Models */,
+				DF46A0FFE4B506FF9C58F8BA /* Assets.xcassets */
+			);
+			path = SnakeRunner;
+			sourceTree = "<group>";
+		};
+		75C59C2A2912BEFC04A9CE4D = {
+			isa = PBXGroup;
+			children = (
+				09DB486CFF165DE793B825B8 /* GameScene.swift */,
+				3CECB656F66815413545E005 /* Snake.swift */
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		A03AA637DD96FAA7449AF7A1 = {
+			isa = PBXGroup;
+			children = (
+				1A3A495E51F12192A5F03FF5 /* GameConfig.swift */,
+				81059AD03F2B8FE98C06D799 /* GameState.swift */
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		39CBB80239C4607964ACEB9A /* SnakeRunner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24ECB7B135B9C2F1555D8D89 /* Build configuration list for PBXNativeTarget "SnakeRunner" */;
+			buildPhases = (
+				F93730DE8454DF802BB10344 /* Sources */,
+				9FF55970AA822286C6B966AD /* Frameworks */,
+				7EAEC6920DB709A4C77A2F17 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SnakeRunner;
+			productName = SnakeRunner;
+			productReference = 5A0AF0382516B4863776AD39 /* SnakeRunner.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5CD759D4193846E4910FD9BB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					39CBB80239C4607964ACEB9A = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 827E9279468A7DA4F2A2BE7E /* Build configuration list for PBXProject "SnakeRunner" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AE7B544DF136DB73FBE8858A;
+			productRefGroup = AA6BE604551B910F6220B523 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				39CBB80239C4607964ACEB9A /* SnakeRunner */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7EAEC6920DB709A4C77A2F17 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58D7E49CFBFFA2D11013730E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F93730DE8454DF802BB10344 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				31DE4E5F9946ED3BE70909E2 /* SnakeRunnerApp.swift in Sources */,
+				3DCEA7B5749DDC7C680FC1CD /* ContentView.swift in Sources */,
+				74D337556A83FD7D562A2658 /* GameScene.swift in Sources */,
+				68E0E9F97310CD0A55F1FB6A /* Snake.swift in Sources */,
+				33453041995244CA14727870 /* GameConfig.swift in Sources */,
+				C9CD461C0DAE97E512A4E237 /* GameState.swift in Sources */
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		FB4E81F79B73E04F6B9FE7B7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFS_SET = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5CD3261EACF91233103B3D4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFS_SET = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7AE7CAA1A9A0CC70862CB406 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ywye09.snakerunner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		21ED25246ACBCBEE254DB35C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ywye09.snakerunner;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMBED_LIBRARIES_WITH_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		827E9279468A7DA4F2A2BE7E /* Build configuration list for PBXProject "SnakeRunner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FB4E81F79B73E04F6B9FE7B7 /* Debug */,
+				5CD3261EACF91233103B3D4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24ECB7B135B9C2F1555D8D89 /* Build configuration list for PBXNativeTarget "SnakeRunner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7AE7CAA1A9A0CC70862CB406 /* Debug */,
+				21ED25246ACBCBEE254DB35C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5CD759D4193846E4910FD9BB /* Project object */;
+}
