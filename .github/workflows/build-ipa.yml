@@ -25,7 +25,7 @@ jobs:
       - name: Build unsigned app
         run: |
           xcodebuild -project SnakeRunner.xcodeproj \
-            -target SnakeRunner \
+            -scheme SnakeRunner \
             -sdk iphoneos \
             -configuration Release \
             -derivedDataPath DerivedData \
